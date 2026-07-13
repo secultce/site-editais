@@ -191,17 +191,7 @@ defineProps({
           <ul class="flex-column ms-n3 nav">
             <li class="nav-item" >
               <a class="nav-link" >
-                (85) 3101- 6767
-              </a>
-            </li>
-            <li class="nav-item" >
-              <a class="nav-link" >
                 (85) 98115-2400
-              </a>
-            </li>
-            <li class="nav-item" >
-              <a class="nav-link" >
-               <strong>E-MAIL:</strong> AGENDAGAB@SECULT.CE.GOV.BR
               </a>
             </li>
           </ul>
