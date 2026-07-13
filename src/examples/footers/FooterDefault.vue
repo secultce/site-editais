@@ -150,7 +150,12 @@ defineProps({
           <ul class="flex-column ms-n3 nav">
             <li class="nav-item" >
               <a class="nav-link" >
-                RUA MAJOR FACUNDO, 500
+                COMPLEXO ESTAÇÃO DAS ARTES
+              </a>
+            </li>
+            <li class="nav-item" >
+              <a class="nav-link" >
+                RUA DR. JOÃO MOREIRA, 540
               </a>
             </li>
             <li class="nav-item" >
@@ -160,7 +165,7 @@ defineProps({
             </li>
             <li class="nav-item" >
               <a class="nav-link" >
-                CEP: 60.025-100
+                CEP: 60.030-000
               </a>
             </li>
             
